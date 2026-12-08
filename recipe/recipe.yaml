@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: tabpfn-extensions
-  version: "0.6.3"
+  version: "0.7.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/tabpfn_extensions-${{ version }}.tar.gz
-  sha256: ff8756d2ae9146920165c0138b21dbb8e86a2d3e0cc106ce1d76324adb68211d
+  sha256: c0e637970a1ad019b72e2ea813d51b6b860d7cc06356cdf57c345ace56a7c827
 
 build:
   number: 0
